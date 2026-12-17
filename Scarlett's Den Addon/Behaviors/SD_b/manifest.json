@@ -2,22 +2,22 @@
     "format_version": 2,
     "metadata": {
         "authors": ["Black Cat & Wolf Entertainment"],
-        "license": "AGPL3",
+        "license": "https://github.com/Black-Cat-Wolf-Entertainment/Scarletts-Den-Bedrock?tab=AGPL-3.0-1-ov-file#AGPL-3.0-1-ov-file",
         "product_type": "addon",
         "url": "https://www.youtube.com/@ScarlettsDenMCBEOfficial"
     },
     "header": {
         "name": "pack.name",
         "description": "pack.description",
-        "uuid": "3f59e210-e62c-442e-b8e8-90080398e200",
-        "min_engine_version": [1, 26, 60],
+        "uuid": "f98152a7-09b9-4d3e-b953-ff758ee6a7ae",
+        "min_engine_version": [1, 26, 70],
         "version": [1, 0, 0]
     },
     "modules": [
         {
             "description": "This is for identifing this pack as behaviors",
             "type": "data",
-            "uuid": "2cf3541f-570c-4b50-a31f-d3d8cd0f29c6",
+            "uuid": "70cb6214-3d83-46f6-af63-03e7dd39bec5",
             "version": [1, 0, 0]
         },
         {
@@ -30,18 +30,25 @@
         }
     ],
     "capabilities": ["script_eval"],
+    //"subpacks": [],
+    "settings": [
+        {
+            "type": "label",
+            "text": "Welcome to the Behavior Configuration!\n\nMore features are coming soon in here as well, we hope you enjoy the addon!"
+        }
+    ],
     "dependencies": [
         {
-            "uuid": "f71ecbc2-5dd1-4e9b-97f5-bf9c9ac49409",
+            "uuid": "369b93df-9202-49f7-ac03-0b6d6b21e776",
             "version": [1, 0, 0]
         },
         {
             "module_name": "@minecraft/server",
-            "version": "2.11.0"
+            "version": "2.12.0"
         },
         {
             "module_name": "@minecraft/server-ui",
-            "version": "2.3.0"
+            "version": "2.4.0"
         }
     ]
 }

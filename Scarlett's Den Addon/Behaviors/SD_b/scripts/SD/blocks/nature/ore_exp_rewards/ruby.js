@@ -1,1 +1,1 @@
-import {system, EquipmentSlot} from "@minecraft/server";
+import {system, world, EquipmentSlot, MatchToolCondition} from "@minecraft/server";

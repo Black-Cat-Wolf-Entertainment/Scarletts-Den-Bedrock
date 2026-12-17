@@ -1,0 +1,14 @@
+{
+    "format_version": "1.26.70",
+    "minecraft:client_biome": {
+        "description": {
+            "identifier": "bcwe_sd:coast_redwood_forest"
+        },
+        "components": {
+            "minecraft:grass_appearance": {
+                "color": "#b15b5b",
+                "grass_is_shaded": true
+            }
+        }
+    }
+}

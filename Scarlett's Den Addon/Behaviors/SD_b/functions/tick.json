@@ -1,5 +1,8 @@
 {
     "values": [
+        //"SD/spawn_texts/spawn_messages",
+        "SD/spawn",
         "SD/commandoutputs"
+        //"SD/items/special/puppy/puppys_collar"
     ]
 }
